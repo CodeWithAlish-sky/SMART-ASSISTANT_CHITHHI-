@@ -1,0 +1,9 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {"name": "Run web app", "type": "debugpy", "request": "launch",
+     "module": "streamlit", "args": ["run", "app.py"], "console": "integratedTerminal"},
+    {"name": "Run terminal chat", "type": "debugpy", "request": "launch",
+     "program": "cli.py", "console": "integratedTerminal"}
+  ]
+}
