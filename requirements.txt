@@ -1,0 +1,9 @@
+openai>=3,<4
+streamlit>=1.60,<2
+python-dotenv>=1.0
+ddgs>=9
+pypdf>=6
+mcp>=2,<3
+pytest>=8
+gTTS>=2.5
+edge-tts>=7
